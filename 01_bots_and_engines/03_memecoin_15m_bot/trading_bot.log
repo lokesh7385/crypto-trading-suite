@@ -1,0 +1,139 @@
+2025-08-09 17:17:39,209 - database - INFO - Database initialized successfully
+2025-08-09 17:17:39,237 - exchange_interface - INFO - Initialized binance in sandbox mode
+2025-08-09 17:17:41,657 - exchange_interface - INFO - Exchange connection successful
+2025-08-09 17:17:41,657 - trading_bot - INFO - Memecoin Trading Bot initialized successfully
+2025-08-09 17:17:41,658 - trading_bot - INFO - Starting Memecoin Trading Bot...
+2025-08-09 17:17:41,660 - trading_bot - INFO - Starting trading cycle...
+2025-08-09 17:17:41,931 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:17:41,932 - trading_bot - WARNING - Insufficient balance: 0 USDT
+2025-08-09 17:18:00,537 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:18:00,972 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:18:01,451 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:18:31,509 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:18:31,894 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:18:32,276 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:19:01,509 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:19:01,899 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:19:02,285 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:19:31,505 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:19:31,939 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:19:32,392 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:20:01,506 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:20:01,986 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:20:02,396 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:20:32,506 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:20:32,983 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:20:33,370 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:21:04,499 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:21:04,926 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:21:05,311 - exchange_interface - ERROR - Error fetching balance: binance {"code":-2014,"msg":"API-key format invalid."}
+2025-08-09 17:23:04,069 - database - INFO - Database initialized successfully
+2025-08-09 17:23:04,084 - exchange_interface - INFO - Initialized bybit in sandbox mode
+2025-08-09 17:23:08,075 - exchange_interface - INFO - Exchange connection successful
+2025-08-09 17:23:08,075 - trading_bot - INFO - Memecoin Trading Bot initialized successfully
+2025-08-09 17:23:08,076 - trading_bot - INFO - Starting Memecoin Trading Bot...
+2025-08-09 17:23:08,077 - trading_bot - INFO - Starting trading cycle...
+2025-08-09 17:23:08,683 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:23:08,683 - trading_bot - WARNING - Insufficient balance: 0 USDT
+2025-08-09 17:23:17,542 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:23:17,776 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:23:17,969 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:23:25,515 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:23:25,723 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:23:25,968 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:29:42,062 - database - INFO - Database initialized successfully
+2025-08-09 17:29:42,076 - exchange_interface - INFO - Initialized bybit in sandbox mode
+2025-08-09 17:29:45,517 - exchange_interface - INFO - Exchange connection successful
+2025-08-09 17:29:45,517 - trading_bot - INFO - Memecoin Trading Bot initialized successfully
+2025-08-09 17:29:45,518 - trading_bot - INFO - Starting Memecoin Trading Bot...
+2025-08-09 17:29:45,519 - trading_bot - INFO - Starting trading cycle...
+2025-08-09 17:29:46,125 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:29:46,125 - trading_bot - WARNING - Insufficient balance: 0 USDT
+2025-08-09 17:29:53,501 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:29:53,711 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:29:53,966 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:30:23,505 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:30:24,574 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:30:25,307 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:30:53,501 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:30:53,767 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:30:54,087 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:31:23,503 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:31:23,706 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:31:23,893 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:32:04,502 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:32:04,697 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:32:04,880 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:33:04,498 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:33:06,834 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:33:08,495 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:34:04,500 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:34:05,448 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:34:07,027 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:35:04,501 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:35:04,601 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:35:04,785 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:36:04,494 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:36:05,200 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:36:05,471 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:37:04,510 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 17:37:04,698 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:37:04,879 - exchange_interface - ERROR - Error fetching balance: 'USDT'
+2025-08-09 17:37:19,975 - trading_bot - WARNING - Closing all positions...
+2025-08-09 17:37:19,976 - trading_bot - INFO - All positions closed
+2025-08-09 17:37:19,976 - trading_bot - INFO - Stopping Memecoin Trading Bot...
+2025-08-09 17:37:19,976 - trading_bot - INFO - Bot stopped successfully
+2025-08-09 18:00:34,816 - database - INFO - Database initialized successfully
+2025-08-09 18:00:34,832 - exchange_interface - INFO - Initialized bybit in sandbox mode
+2025-08-09 18:00:38,097 - exchange_interface - INFO - Exchange connection successful
+2025-08-09 18:00:38,097 - trading_bot - INFO - Memecoin Trading Bot initialized successfully
+2025-08-09 18:00:38,098 - trading_bot - INFO - Starting Memecoin Trading Bot...
+2025-08-09 18:00:38,099 - trading_bot - INFO - Starting trading cycle...
+2025-08-09 18:00:38,783 - trading_bot - INFO - Market DOGEUSDT is not active - skipping
+2025-08-09 18:00:40,010 - technical_analysis - ERROR - Error generating signals: module 'ta.volume' has no attribute 'VolumeRateOfChangeIndicator'
+2025-08-09 18:00:40,013 - trading_bot - INFO - SHIBUSDT Analysis: HOLD (Confidence: 0.00)
+2025-08-09 18:00:40,015 - trading_bot - INFO -   - Error in signal generation
+2025-08-09 18:00:40,015 - trading_bot - INFO -   - Low confidence - holding position
+2025-08-09 18:00:41,123 - exchange_interface - ERROR - Error fetching ticker for PEPEUSDT: bybit does not have market symbol PEPEUSDT
+2025-08-09 18:00:41,123 - trading_bot - INFO - Market PEPEUSDT is not active - skipping
+2025-08-09 18:00:42,138 - exchange_interface - ERROR - Error fetching ticker for FLOKIUSDT: bybit does not have market symbol FLOKIUSDT
+2025-08-09 18:00:42,138 - trading_bot - INFO - Market FLOKIUSDT is not active - skipping
+2025-08-09 18:00:43,139 - exchange_interface - ERROR - Error fetching ticker for BONKUSDT: bybit does not have market symbol BONKUSDT
+2025-08-09 18:00:43,139 - trading_bot - INFO - Market BONKUSDT is not active - skipping
+2025-08-09 18:00:44,352 - trading_bot - INFO - Market WIFUSDT is not active - skipping
+2025-08-09 18:00:45,546 - exchange_interface - ERROR - Error checking market activity: '>=' not supported between instances of 'NoneType' and 'float'
+2025-08-09 18:00:45,547 - trading_bot - INFO - Market BOMEUSDT is not active - skipping
+2025-08-09 18:00:46,562 - exchange_interface - ERROR - Error fetching ticker for MYROUSDT: bybit does not have market symbol MYROUSDT
+2025-08-09 18:00:46,563 - trading_bot - INFO - Market MYROUSDT is not active - skipping
+2025-08-09 18:00:47,576 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:00:47,643 - trading_bot - INFO - Trading cycle completed
+2025-08-09 18:00:47,644 - trading_bot - INFO - Starting trading cycle...
+2025-08-09 18:00:48,142 - trading_bot - INFO - Market DOGEUSDT is not active - skipping
+2025-08-09 18:00:49,376 - technical_analysis - ERROR - Error generating signals: module 'ta.volume' has no attribute 'VolumeRateOfChangeIndicator'
+2025-08-09 18:00:49,379 - trading_bot - INFO - SHIBUSDT Analysis: HOLD (Confidence: 0.00)
+2025-08-09 18:00:49,379 - trading_bot - INFO -   - Error in signal generation
+2025-08-09 18:00:49,380 - trading_bot - INFO -   - Low confidence - holding position
+2025-08-09 18:00:50,419 - exchange_interface - ERROR - Error fetching ticker for PEPEUSDT: bybit does not have market symbol PEPEUSDT
+2025-08-09 18:00:50,420 - trading_bot - INFO - Market PEPEUSDT is not active - skipping
+2025-08-09 18:00:51,434 - exchange_interface - ERROR - Error fetching ticker for FLOKIUSDT: bybit does not have market symbol FLOKIUSDT
+2025-08-09 18:00:51,436 - trading_bot - INFO - Market FLOKIUSDT is not active - skipping
+2025-08-09 18:00:52,445 - exchange_interface - ERROR - Error fetching ticker for BONKUSDT: bybit does not have market symbol BONKUSDT
+2025-08-09 18:00:52,445 - trading_bot - INFO - Market BONKUSDT is not active - skipping
+2025-08-09 18:00:53,503 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:00:53,561 - trading_bot - INFO - Market WIFUSDT is not active - skipping
+2025-08-09 18:00:54,758 - exchange_interface - ERROR - Error checking market activity: '>=' not supported between instances of 'NoneType' and 'float'
+2025-08-09 18:00:54,759 - trading_bot - INFO - Market BOMEUSDT is not active - skipping
+2025-08-09 18:00:55,769 - exchange_interface - ERROR - Error fetching ticker for MYROUSDT: bybit does not have market symbol MYROUSDT
+2025-08-09 18:00:55,771 - trading_bot - INFO - Market MYROUSDT is not active - skipping
+2025-08-09 18:00:56,773 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:00:56,831 - trading_bot - INFO - Trading cycle completed
+2025-08-09 18:01:23,505 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:02:04,491 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:03:04,497 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:03:22,643 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:03:52,148 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:04:23,495 - trading_strategy - ERROR - Error getting risk metrics: 'win_rate'
+2025-08-09 18:04:27,397 - trading_bot - WARNING - Closing all positions...
+2025-08-09 18:04:27,397 - trading_bot - INFO - All positions closed
+2025-08-09 18:04:27,397 - trading_bot - INFO - Stopping Memecoin Trading Bot...
+2025-08-09 18:04:27,398 - trading_bot - INFO - Bot stopped successfully

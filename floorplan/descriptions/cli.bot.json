@@ -1,0 +1,28 @@
+{
+  "files": {
+    "01_bots_and_engines/04_master_supertrend_cli/supertrend_bot/__init__.py": {
+      "name": "Supertrend Bot Exports",
+      "description": "Exports the core indicator, strategy, and backtest submodules for the CLI package."
+    },
+    "01_bots_and_engines/04_master_supertrend_cli/supertrend_bot/backtest.py": {
+      "name": "CSV Strategy Backtester",
+      "description": "Simulates bar-by-bar equity, fees, and slippage from generated Supertrend signal columns."
+    },
+    "01_bots_and_engines/04_master_supertrend_cli/supertrend_bot/data.py": {
+      "name": "CLI Exchange Data Loader",
+      "description": "Fetches closed OHLCV candles from CCXT exchanges for live paper trading."
+    },
+    "01_bots_and_engines/04_master_supertrend_cli/supertrend_bot/indicators.py": {
+      "name": "Wilder ATR & Supertrend",
+      "description": "Calculates EMA, RMA, true range, ATR, and Supertrend bands matching TradingView rules."
+    },
+    "01_bots_and_engines/04_master_supertrend_cli/supertrend_bot/paper.py": {
+      "name": "CLI Paper Trading Loop",
+      "description": "Polls closed exchange candles and logs simulated paper trades and equity to CSV."
+    },
+    "01_bots_and_engines/04_master_supertrend_cli/supertrend_bot/strategy.py": {
+      "name": "Pine v9 State Machine",
+      "description": "Replicates the four-Supertrend and EMA200 TradingView signal state machine in Python."
+    }
+  }
+}

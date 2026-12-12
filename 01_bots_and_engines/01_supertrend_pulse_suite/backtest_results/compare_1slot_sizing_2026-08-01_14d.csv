@@ -1,0 +1,5 @@
+Config,Trades,Win Rate,Profit Factor,Net Profit ($),ROI (%),Max DD ($),Max DD (%),Ending Equity,CB Tripped,TP1 Hits,TP2 Hits,Runner Leg 2 Stops,Full Trailing Stops,Catastrophic Stops
+1 Slot | 50% Margin (Compounding),95,0.0,1.82042039884789,12.239144602639819,0.0,0.0,0.0,22.23914460263982,False,31,12,15,31,1
+1 Slot | 100% Margin (Compounding),95,0.0,1.7292745250306916,27.330557239284992,0.0,0.0,0.0,37.33055723928499,False,31,12,15,31,1
+1 Slot | 10% Margin (Compounding),95,0.0,1.8990180914358046,1.8976920497910843,0.0,0.0,0.0,11.897692049791084,False,31,12,15,31,1
+5 Slots | 10% Margin (Baseline),263,0.0,2.2268947786265754,8.38133559933119,0.0,0.0,0.0,18.38133559933119,False,94,39,48,71,4

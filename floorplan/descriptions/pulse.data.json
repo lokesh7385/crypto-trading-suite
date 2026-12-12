@@ -1,0 +1,12 @@
+{
+  "files": {
+    "01_bots_and_engines/01_supertrend_pulse_suite/fetch_pit_universe.py": {
+      "name": "PIT Universe Downloader",
+      "description": "Fetches and saves 5-minute candle histories for the top liquid Bybit perpetual contracts."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/market_data_engine.py": {
+      "name": "Market Data & Gainer Engine",
+      "description": "Downloads verified Bybit perpetual candles and builds daily top-gainer calendars from saved CSVs."
+    }
+  }
+}

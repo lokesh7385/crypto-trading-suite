@@ -1,0 +1,7 @@
+Variant,Trades,Win Rate (%),Profit Factor,Total ROI (%),Max DD (%),Moves >= 2.5%,Moves >= 4.0%,Max Move (%)
+Variant A: Stage 1 TP +2.0% (50%) + BE + Trail 15m Slow ST,506,34.0,0.74,-63.3,76.4,30,12,9.5
+Variant B: Stage 1 TP +2.5% (50%) + BE + Trail 15m Slow ST,497,32.0,0.76,-57.6,77.6,37,12,10.3
+Variant C: Stage 1 TP +3.0% (50%) + BE + Trail 15m Slow ST,494,30.4,0.75,-57.4,78.6,50,16,10.6
+Variant D: Stage 1 TP +2.0% (50%) + Stage 2 TP +5.0% (50%),545,34.3,0.8,-55.6,73.5,50,0,3.5
+Variant E: Stage 1 TP +2.5% (50%) + Stage 2 TP +6.0% (50%),518,32.8,0.79,-54.3,74.3,43,31,4.3
+Variant F: Stage 1 TP +3.0% (50%) + Stage 2 TP +8.0% (50%),508,31.5,0.78,-52.2,79.2,54,20,5.5

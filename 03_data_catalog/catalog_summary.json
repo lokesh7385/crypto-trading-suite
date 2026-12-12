@@ -1,0 +1,18 @@
+{
+  "total_market_csvs": 2751,
+  "unique_symbols_count": 193,
+  "timeframes": [
+    "15m",
+    "1m",
+    "5m"
+  ],
+  "total_market_csv_mb": 2203.31,
+  "total_backtest_csvs": 176,
+  "total_spreadsheets": 4,
+  "subsystems": [
+    "01_supertrend_pulse_suite",
+    "02_bybit_lean_regime",
+    "03_memecoin_15m_bot",
+    "04_master_supertrend_cli"
+  ]
+}

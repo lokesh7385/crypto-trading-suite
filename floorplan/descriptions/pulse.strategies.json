@@ -1,0 +1,44 @@
+{
+  "files": {
+    "01_bots_and_engines/01_supertrend_pulse_suite/indicators_bigbeluga.py": {
+      "name": "BigBeluga Indicator Set",
+      "description": "Computes the Two-Pole Oscillator and Volumatic VIDYA indicators converted from TradingView."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_1_ema50_atr_chop_filter.py": {
+      "name": "Strategy 1 ATR Chop Filter",
+      "description": "Tests EMA 4/13/50 momentum entries filtered by ATR clearance and candle-range chop checks."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_1_ema50_trend_invalidation.py": {
+      "name": "Strategy 1 EMA50 Exit",
+      "description": "Implements the top-3 gainers EMA crossover strategy that exits when price closes past EMA50."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_15m_split_scaleout.py": {
+      "name": "15m Split Scale-Out Strategy",
+      "description": "Tests a 15-minute dual Supertrend strategy with 1-hour trend alignment and split profit targets."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_2_ema_cross_exit.py": {
+      "name": "Strategy 2 EMA Cross Exit",
+      "description": "Runs a bidirectional top-gainer strategy that exits positions on reverse EMA 4/13 crosses."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_3_rr_1_to_5.py": {
+      "name": "Strategy 3 Fixed 1:5 Target",
+      "description": "Backtests a bidirectional top-gainer strategy using fixed 1-to-5 risk-to-reward brackets."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_30m_dip_bounce.py": {
+      "name": "30m Dip-Bounce Strategy",
+      "description": "Tests 30-minute pullback bounce entries aligned with a 4-hour macro Supertrend filter."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_early_ignition_scanner.py": {
+      "name": "Early Ignition Scanner",
+      "description": "Scans perpetual pairs for sudden 5x to 10x volume spikes before they top daily gainer lists."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_htf_sniper_big_moves.py": {
+      "name": "HTF Sniper Big Moves",
+      "description": "Targets larger 15m/1h swing expansions using Supertrend, EMA50 slope, and Kaufman efficiency filters."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_hybrid_supertrend_ema_kama.py": {
+      "name": "Hybrid Supertrend EMA KAMA",
+      "description": "Combines dual Supertrend pullback entries with EMA trend gates, Kaufman ER, and MACD filters."
+    }
+  }
+}

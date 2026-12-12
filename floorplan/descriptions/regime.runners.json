@@ -1,0 +1,28 @@
+{
+  "files": {
+    "01_bots_and_engines/02_bybit_lean_regime/diagnose_edge.py": {
+      "name": "Regime Edge Diagnostic",
+      "description": "Checks signal edge and trade distribution against the saved DuckDB market history."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/inspect_journal.py": {
+      "name": "Live Trade Journal Viewer",
+      "description": "Prints equity, active positions, deposits, and win rate from the live DuckDB journal."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/run_oos_validation.py": {
+      "name": "Out-of-Sample Validator",
+      "description": "Runs continuous 44-day walk-forward validation of the regime strategy on real Bybit data."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/run_pipeline.py": {
+      "name": "Regime Pipeline Runner",
+      "description": "Runs the end-to-end universe selection, data fetch, signal generation, and backtest pipeline."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/test_data_pipeline.py": {
+      "name": "Data Pipeline Check",
+      "description": "Verifies that the Bybit universe selector and multi-stream DuckDB loader work properly."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/verify_capital_scaling.py": {
+      "name": "Capital Scaling Verifier",
+      "description": "Tests micro-capital tiers and weekly deposit tracking across a 44-day out-of-sample window."
+    }
+  }
+}

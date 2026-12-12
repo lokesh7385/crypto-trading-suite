@@ -1,0 +1,249 @@
+{
+  "$schema": "floorplan/architecture@1",
+  "project": {
+    "name": "Crypto Trading Suite",
+    "summary": "Unified collection of automated crypto trading bots, market regime engines, strategy backtesters, research experiments, and historical trade datasets.",
+    "entrypoints": [
+      "01_bots_and_engines/01_supertrend_pulse_suite/app.py",
+      "01_bots_and_engines/01_supertrend_pulse_suite/1min.py",
+      "01_bots_and_engines/02_bybit_lean_regime/run_pipeline.py",
+      "01_bots_and_engines/03_memecoin_15m_bot/dashboard.py",
+      "01_bots_and_engines/04_master_supertrend_cli/main.py"
+    ]
+  },
+  "audience": "everyone",
+  "nodes": [
+    {
+      "id": "pulse",
+      "label": "Supertrend & PULSE Suite",
+      "kind": "service",
+      "summary": "Runs live perpetual futures trading bots, tests dozens of trend-following strategies, and saves historical price candles.",
+      "paths": [
+        "01_bots_and_engines/01_supertrend_pulse_suite/**"
+      ]
+    },
+    {
+      "id": "pulse.live",
+      "parent": "pulse",
+      "label": "Live Trading Runners",
+      "kind": "worker",
+      "summary": "Executes live and simulated perpetual trades on 1-minute and 5-minute charts with startup and stop scripts.",
+      "paths": [
+        "01_bots_and_engines/01_supertrend_pulse_suite/app.py",
+        "01_bots_and_engines/01_supertrend_pulse_suite/1min.py",
+        "01_bots_and_engines/01_supertrend_pulse_suite/1min_live.py",
+        "01_bots_and_engines/01_supertrend_pulse_suite/15_min.py",
+        "01_bots_and_engines/01_supertrend_pulse_suite/cloud_pulse_runner.py",
+        "01_bots_and_engines/01_supertrend_pulse_suite/strategy_1_live.py",
+        "01_bots_and_engines/01_supertrend_pulse_suite/start_1min_bot.sh",
+        "01_bots_and_engines/01_supertrend_pulse_suite/stop_1min_bot.sh"
+      ]
+    },
+    {
+      "id": "pulse.strategies",
+      "parent": "pulse",
+      "label": "Strategy Rules & Indicators",
+      "kind": "library",
+      "summary": "Defines entry, exit, stop-loss, and technical indicator rules across multiple timeframes.",
+      "paths": [
+        "01_bots_and_engines/01_supertrend_pulse_suite/strategy_*.py",
+        "01_bots_and_engines/01_supertrend_pulse_suite/indicators_bigbeluga.py"
+      ]
+    },
+    {
+      "id": "pulse.backtesters",
+      "parent": "pulse",
+      "label": "Portfolio Backtesters",
+      "kind": "worker",
+      "summary": "Replays historical price candles across top-gainer coins to score strategy profitability and drawdown.",
+      "paths": [
+        "01_bots_and_engines/01_supertrend_pulse_suite/backtest_*.py"
+      ]
+    },
+    {
+      "id": "pulse.data",
+      "parent": "pulse",
+      "label": "Market Data Engine",
+      "kind": "data",
+      "summary": "Downloads and saves point-in-time historical candle data across nearly two hundred perpetual pairs.",
+      "paths": [
+        "01_bots_and_engines/01_supertrend_pulse_suite/market_data_engine.py",
+        "01_bots_and_engines/01_supertrend_pulse_suite/fetch_pit_universe.py"
+      ]
+    },
+    {
+      "id": "pulse.research",
+      "parent": "pulse",
+      "label": "Research Experiments",
+      "kind": "script",
+      "summary": "Holds sixty-four standalone parameter sweeps, filter tests, and walk-forward stress-test scripts.",
+      "paths": [
+        "01_bots_and_engines/01_supertrend_pulse_suite/scratch/**"
+      ]
+    },
+    {
+      "id": "regime",
+      "label": "Bybit Lean Regime Engine",
+      "kind": "service",
+      "summary": "Detects market-wide trend regimes using rolling volume profiles and executes live or simulated Bybit trades.",
+      "paths": [
+        "01_bots_and_engines/02_bybit_lean_regime/**"
+      ]
+    },
+    {
+      "id": "regime.core",
+      "parent": "regime",
+      "label": "Regime & Execution Core",
+      "kind": "library",
+      "summary": "Selects the coin universe, fetches candles, computes zero-lookahead volume profiles, and manages live WebSocket orders.",
+      "paths": [
+        "01_bots_and_engines/02_bybit_lean_regime/src/**"
+      ]
+    },
+    {
+      "id": "regime.runners",
+      "parent": "regime",
+      "label": "Validation & Journal Tools",
+      "kind": "script",
+      "summary": "Runs out-of-sample walk-forward tests, capital scaling checks, and reads the live trade journal.",
+      "paths": [
+        "01_bots_and_engines/02_bybit_lean_regime/*.py"
+      ]
+    },
+    {
+      "id": "memecoin",
+      "label": "Memecoin 15m Bot & Dashboard",
+      "kind": "ui",
+      "summary": "Monitors memecoin momentum on 15-minute charts and serves a live web dashboard for control and PnL tracking.",
+      "paths": [
+        "01_bots_and_engines/03_memecoin_15m_bot/**"
+      ]
+    },
+    {
+      "id": "cli",
+      "label": "Master Supertrend CLI",
+      "kind": "service",
+      "summary": "Replicates a TradingView Pine Script strategy in Python for CSV signal generation, backtesting, and paper trading.",
+      "paths": [
+        "01_bots_and_engines/04_master_supertrend_cli/**"
+      ]
+    },
+    {
+      "id": "cli.bot",
+      "parent": "cli",
+      "label": "Supertrend Core Library",
+      "kind": "library",
+      "summary": "Computes Wilder ATR Supertrend bands, generates buy/sell signals, and runs local paper-trading loops.",
+      "paths": [
+        "01_bots_and_engines/04_master_supertrend_cli/supertrend_bot/**"
+      ]
+    },
+    {
+      "id": "ext.bybit",
+      "label": "Bybit Exchange",
+      "kind": "external",
+      "summary": "Provides live perpetual futures market data, WebSocket streams, and order execution.",
+      "packages": ["pybit"],
+      "hosts": ["api.bybit.com", "api-testnet.bybit.com", "api-demo.bybit.com"]
+    },
+    {
+      "id": "ext.exchanges",
+      "label": "Multi-Exchange Feeds (CCXT)",
+      "kind": "external",
+      "summary": "Connects bots to Binance, KuCoin, OKX, and other exchanges for candle feeds and paper/live trading.",
+      "packages": ["ccxt"],
+      "hosts": ["api.binance.com"]
+    },
+    {
+      "id": "ext.storage",
+      "label": "Local Trade Databases",
+      "kind": "external",
+      "summary": "Stores saved market history, live account equity, active positions, and closed trade journals on disk.",
+      "packages": ["duckdb"]
+    }
+  ],
+  "edges": [
+    {
+      "from": "pulse.data",
+      "to": "ext.bybit",
+      "kind": "http",
+      "label": "Fetches OHLCV candles",
+      "description": "Downloads historical 1m, 5m, and 15m candles into local CSV caches."
+    },
+    {
+      "from": "pulse.live",
+      "to": "ext.bybit",
+      "kind": "http",
+      "label": "Places live/demo orders",
+      "description": "Submits market and limit orders with stop-loss and take-profit parameters."
+    },
+    {
+      "from": "regime.core",
+      "to": "ext.storage",
+      "kind": "data",
+      "label": "Reads/writes DuckDB journal",
+      "description": "Persists account equity, active positions, cooldowns, and market caches."
+    },
+    {
+      "from": "memecoin",
+      "to": "ext.exchanges",
+      "kind": "http",
+      "label": "Fetches tickers & orders",
+      "description": "Queries exchange balances, OHLCV bars, and executes memecoin trades via CCXT."
+    },
+    {
+      "from": "cli.bot",
+      "to": "ext.exchanges",
+      "kind": "http",
+      "label": "Streams closed candles",
+      "description": "Polls live exchange candles for real-time paper trading."
+    }
+  ],
+  "flows": [
+    {
+      "id": "pulse-backtest-to-live",
+      "title": "PULSE Backtest to Live Execution",
+      "description": "How historical price candles are fetched, tested across strategies, and traded live.",
+      "steps": [
+        { "node": "ext.bybit", "note": "Exchange provides raw 1m/5m/15m perpetual futures candle history." },
+        { "node": "pulse.data", "note": "Market Data Engine caches 2,751 CSV datasets locally for zero-lookahead replay." },
+        { "node": "pulse.strategies", "note": "Strategy modules compute EMA, ATR, KAMA, and Supertrend signals." },
+        { "node": "pulse.backtesters", "note": "Backtesters simulate multi-slot capital compounding and export CSV reports." },
+        { "node": "pulse.live", "note": "Live runners deploy the validated rules to Bybit demo or mainnet accounts." }
+      ]
+    },
+    {
+      "id": "regime-live-loop",
+      "title": "Bybit Lean Regime Live Cycle",
+      "description": "Cross-sectional market breadth and DuckDB-persisted live execution.",
+      "steps": [
+        { "node": "ext.bybit", "note": "WebSocket streams live klines, open interest, and funding rates." },
+        { "node": "regime.core", "note": "Computes rolling Volume Profile (POC/VAH/VAL) and market breadth across 30 coins." },
+        { "node": "ext.storage", "note": "Saves active positions, deposits, and trade history safely in DuckDB." },
+        { "node": "regime.runners", "note": "Inspects live journal equity, win rate, and pure trading ROI." }
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "node": "pulse",
+      "title": "Supertrend & PULSE Suite",
+      "note": "The largest subsystem: live bots, 10+ strategy engines, 64 research scripts, and 2,751 cached OHLCV CSVs."
+    },
+    {
+      "node": "regime",
+      "title": "Bybit Lean Regime Engine",
+      "note": "A hardened cross-sectional regime trader backed by DuckDB state persistence and out-of-sample walk-forward tests."
+    },
+    {
+      "node": "memecoin",
+      "title": "Memecoin 15m Bot & Dashboard",
+      "note": "An automated 15-minute memecoin trader paired with a local web dashboard and SQLite trade database."
+    },
+    {
+      "node": "cli",
+      "title": "Master Supertrend CLI",
+      "note": "A clean command-line tool that mirrors a TradingView Pine Script strategy for CSV backtesting and paper trading."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment secrets (keep .env.example and env_example.txt tracked)
+.env
+.env.local
+.env.txt
+*.pem
+*.key
+
+# Large regenerable binary pickle caches (>50 MB exceeds GitHub limits)
+**/data_cache/pit_universe_*.pkl
+**/data_cache/*_proc.pkl
+
+# IDE & OS metadata
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Floorplan build cache (keep architecture.json, descriptions/, and index.html/export)
+floorplan/.cache/
+floorplan/serve.pid

@@ -1,0 +1,32 @@
+{
+  "files": {
+    "01_bots_and_engines/03_memecoin_15m_bot/config.py": {
+      "name": "Memecoin Bot Settings",
+      "description": "Loads exchange credentials, memecoin pairs, and risk limits from environment settings."
+    },
+    "01_bots_and_engines/03_memecoin_15m_bot/dashboard.py": {
+      "name": "Memecoin Web Dashboard",
+      "description": "Serves a live local web dashboard for bot controls, PnL charts, trade tables, and settings."
+    },
+    "01_bots_and_engines/03_memecoin_15m_bot/database.py": {
+      "name": "SQLite Trade Store",
+      "description": "Reads and writes memecoin trades, open positions, and performance stats in SQLite."
+    },
+    "01_bots_and_engines/03_memecoin_15m_bot/exchange_interface.py": {
+      "name": "CCXT Exchange Wrapper",
+      "description": "Connects to Binance, KuCoin, or OKX via CCXT to fetch candles, balances, and place orders."
+    },
+    "01_bots_and_engines/03_memecoin_15m_bot/technical_analysis.py": {
+      "name": "Memecoin Indicator Suite",
+      "description": "Computes RSI, MACD, Bollinger Bands, Stochastic, and volume spikes on 15-minute bars."
+    },
+    "01_bots_and_engines/03_memecoin_15m_bot/trading_bot.py": {
+      "name": "Memecoin Bot Scheduler",
+      "description": "Polls configured memecoins on a schedule, evaluates signals, and manages active positions."
+    },
+    "01_bots_and_engines/03_memecoin_15m_bot/trading_strategy.py": {
+      "name": "Memecoin Signal Logic",
+      "description": "Scores indicator confluence and calculates dynamic stop-loss and take-profit levels."
+    }
+  }
+}

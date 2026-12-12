@@ -1,0 +1,36 @@
+{
+  "files": {
+    "01_bots_and_engines/01_supertrend_pulse_suite/15_min.py": {
+      "name": "15m PULSE Backtester",
+      "description": "Replays 15-minute candles with KAMA, Aurora bands, and multiple exit rules to score performance."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/1min_live.py": {
+      "name": "1m Live Launcher",
+      "description": "Starts the 1-minute dual Supertrend trading system in paper or live mode from one command."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/1min.py": {
+      "name": "1m Dual Supertrend Engine",
+      "description": "Runs the multi-timeframe 1m/5m dual Supertrend pullback strategy for backtests and live Bybit trading."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/app.py": {
+      "name": "5m Strategy 1 Cloud Bot",
+      "description": "Trades up to three top-gainer Bybit pairs concurrently on 5-minute charts with EMA50 invalidation."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/cloud_pulse_runner.py": {
+      "name": "Cloud PULSE Runner",
+      "description": "Runs the 15-minute AlgoForex PULSE and Supertrend cloud bot with Discord trade alerts."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/start_1min_bot.sh": {
+      "name": "Start 1m Bot Script",
+      "description": "Launches the 1-minute live trading bot in the background with process tracking."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/stop_1min_bot.sh": {
+      "name": "Stop 1m Bot Script",
+      "description": "Stops the background 1-minute live trading bot cleanly using its saved process ID."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/strategy_1_live.py": {
+      "name": "Strategy 1 Local Live Bot",
+      "description": "Runs the 5-minute EMA50 trend-invalidation strategy directly on a local PC against Bybit."
+    }
+  }
+}

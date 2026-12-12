@@ -1,0 +1,13 @@
+Timeframe Pair,Target Model,Trades,Win Rate (%),Profit Factor,Compounded ROI (%),Max DD (%),Moves >= 2.0%,Moves >= 4.0%,Max Move (%)
+Pair A: LTF 5m / HTF 15m,Split 50% @ +1.5% + 50% @ +3.5% (BE Ratchet),695,50.8,0.61,-88.4,88.4,127,0,2.8
+Pair A: LTF 5m / HTF 15m,Split 50% @ +2.0% + 50% @ +5.0% (BE Ratchet),567,50.3,0.99,-6.9,39.4,113,0,3.5
+Pair A: LTF 5m / HTF 15m,Split 50% @ +2.0% + 50% Runner (Trail Slow ST),568,48.1,0.93,-23.0,62.7,73,27,21.3
+Pair A: LTF 5m / HTF 15m,Fixed Wave: 100% @ +3.0%,729,40.1,0.77,-71.9,81.0,233,0,3.0
+Pair B: LTF 5m / HTF 30m,Split 50% @ +1.5% + 50% @ +3.5% (BE Ratchet),878,49.7,0.56,-94.3,94.4,144,0,2.8
+Pair B: LTF 5m / HTF 30m,Split 50% @ +2.0% + 50% @ +5.0% (BE Ratchet),761,43.0,0.59,-93.1,93.1,101,0,3.5
+Pair B: LTF 5m / HTF 30m,Split 50% @ +2.0% + 50% Runner (Trail Slow ST),659,42.6,0.6,-88.3,89.5,67,26,17.1
+Pair B: LTF 5m / HTF 30m,Fixed Wave: 100% @ +3.0%,785,39.7,0.73,-83.4,85.3,237,0,3.0
+Pair C: LTF 15m / HTF 60m,Split 50% @ +1.5% + 50% @ +3.5% (BE Ratchet),209,54.5,0.74,-47.2,52.2,49,0,2.8
+Pair C: LTF 15m / HTF 60m,Split 50% @ +2.0% + 50% @ +5.0% (BE Ratchet),165,53.3,0.82,-28.5,34.7,29,0,3.5
+Pair C: LTF 15m / HTF 60m,Split 50% @ +2.0% + 50% Runner (Trail Slow ST),187,51.3,0.76,-42.1,52.3,24,7,25.3
+Pair C: LTF 15m / HTF 60m,Fixed Wave: 100% @ +3.0%,181,50.8,0.94,-16.1,50.4,82,0,3.0

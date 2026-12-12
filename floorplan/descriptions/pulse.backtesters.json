@@ -1,0 +1,20 @@
+{
+  "files": {
+    "01_bots_and_engines/01_supertrend_pulse_suite/backtest_af_pulse_multi.py": {
+      "name": "AF PULSE Multi-Day Backtest",
+      "description": "Simulates chronological multi-day PULSE compounding with a five-dollar equity circuit breaker."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/backtest_ema_top_gainer.py": {
+      "name": "EMA Top-Gainer Optimizer",
+      "description": "Sweeps take-profit and stop-loss presets on daily top-gainer coins using EMA 4/13/50 rules."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/backtest_pit_strategy1.py": {
+      "name": "PIT Strategy 1 Backtester",
+      "description": "Replays Strategy 1 using 15-minute rolling discovery windows to eliminate future-selection bias."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/backtest_top3_gainers_comparison.py": {
+      "name": "Top-3 Gainers Comparator",
+      "description": "Compares single-coin versus multi-slot top-3 gainer execution modes across Strategy 1."
+    }
+  }
+}

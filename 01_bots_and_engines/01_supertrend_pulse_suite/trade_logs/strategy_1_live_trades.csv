@@ -1,0 +1,2 @@
+timestamp,symbol,direction,entry_price,exit_price,sl_price,qty,order_notional,net_pnl,return_pct,ending_balance,exit_reason,bars_held
+2026-09-18 08:40:02,APT/USDT:USDT,LONG,0.6676,0.6644,0.6342199999999999,14.979168394248058,10.000092820000003,-0.0609334595275935,-0.6093289394847186,8.927149170472406,EMA 50 Trend Invalidation,2

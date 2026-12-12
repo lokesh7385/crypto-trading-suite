@@ -1,0 +1,8 @@
+{
+  "files": {
+    "01_bots_and_engines/04_master_supertrend_cli/main.py": {
+      "name": "Master Supertrend CLI",
+      "description": "Provides command-line subcommands to generate signals, backtest CSVs, or paper-trade live."
+    }
+  }
+}

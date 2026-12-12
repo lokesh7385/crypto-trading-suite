@@ -1,0 +1,28 @@
+{
+  "files": {
+    "01_bots_and_engines/02_bybit_lean_regime/src/__init__.py": {
+      "name": "Regime Package Marker",
+      "description": "Marks the Bybit Lean Regime core folder as an importable Python package with version info."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/src/backtester.py": {
+      "name": "Regime Portfolio Backtester",
+      "description": "Simulates multi-coin trades with doubled stress fees, slippage, cooldowns, and capital tiers."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/src/data_loader.py": {
+      "name": "Bybit Multi-Stream Loader",
+      "description": "Downloads Bybit klines, open interest, and funding rates and saves them into DuckDB."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/src/live_executor.py": {
+      "name": "Bybit Live Regime Executor",
+      "description": "Streams live Bybit WebSocket prices, updates volume profiles, and submits paper or real orders."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/src/regime_core.py": {
+      "name": "Volume Profile Regime Engine",
+      "description": "Calculates zero-lookahead POC/VAH/VAL levels, market breadth, and four regime trade signals."
+    },
+    "01_bots_and_engines/02_bybit_lean_regime/src/universe.py": {
+      "name": "Bybit Mid-Cap Universe",
+      "description": "Filters Bybit linear perpetual contracts to select clean mid-cap trading pairs."
+    }
+  }
+}

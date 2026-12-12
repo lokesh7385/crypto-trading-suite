@@ -1,0 +1,9 @@
+trades,win_rate,profit_factor,ending_equity,roi_pct,max_dd_pct,green_day_pct,green_days,Config
+2146,44.0,0.65,0.42,-95.8,95.77,24.2,22/91,"1. Baseline Dual ST (LONG, 0.5% TP)"
+2144,44.0,0.65,0.39,-96.1,96.12,24.2,22/91,"2. Hybrid: ST + EMA50 Slope + EMA21 (LONG, 0.5% TP)"
+1678,43.6,0.62,1.04,-89.6,90.07,24.4,22/90,"3. Hybrid: ST + EMA50 + KAMA ER>=0.20 (LONG, 0.5% TP)"
+1494,43.8,0.61,1.53,-84.7,85.23,24.2,22/91,"4. Hybrid: ST + EMA50 + KAMA ER>=0.25 (LONG, 0.5% TP)"
+2080,38.3,0.76,2.74,-72.6,72.56,33.0,30/91,"5. Hybrid: ST + EMA50 Slope + EMA21 (LONG, 0.75% TP)"
+1616,36.4,0.69,1.94,-80.6,81.09,27.8,25/90,"6. Hybrid: ST + EMA50 + KAMA ER>=0.20 (LONG, 0.75% TP)"
+3305,44.1,0.64,-5.21,-152.1,152.14,19.8,18/91,"7. Hybrid: ST + EMA50 Slope + EMA21 (BOTH, 0.5% TP)"
+2467,35.8,0.67,-2.56,-125.6,125.67,26.4,24/91,"8. Hybrid: ST + EMA50 + KAMA ER>=0.20 (BOTH, 0.75% TP)"

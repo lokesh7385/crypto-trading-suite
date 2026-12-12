@@ -1,0 +1,10 @@
+Config,Trades,Win Rate (%),Profit Factor,Total ROI (%),Max DD (%),Avg Daily ROI (%),Best Day ROI (%),Worst Day ROI (%),Green Days (%),Days >= 50% ROI (%),Days >= 30% ROI (%),Days >= 20% ROI (%),Days >= 10% ROI (%)
+"1. Baseline: 5 Slots @ 10% Margin (15m CD, 10h Session)",343,67.3,2.59,88.0,3.2,2.8,8.6,0.3,100.0,0.0,0.0,0.0,0.0
+"2. High-Freq Baseline: 5 Slots @ 10% Margin (5m CD, 10h Session)",425,66.6,2.38,110.1,2.6,3.3,10.0,-0.3,91.3,0.0,0.0,0.0,0.0
+"3. Dual Slot: 2 Slots @ 45% Margin (15m CD, 10h Session)",305,67.2,3.0,1047.8,14.1,11.6,37.0,-2.2,95.7,0.0,4.3,26.1,52.2
+"4. Dual Slot Turbo: 2 Slots @ 45% Margin (5m CD, 10h Session)",364,67.0,2.91,1727.5,10.5,14.0,39.9,-1.4,91.3,0.0,13.0,21.7,52.2
+"5. Sniper: 1 Slot @ 80% Margin (15m CD, 10h Session)",124,43.5,3.1,4478.5,27.9,24.7,237.6,-13.6,65.2,13.0,17.4,26.1,60.9
+"6. Sniper Turbo: 1 Slot @ 80% Margin (5m CD, 10h Session)",127,41.7,2.73,3375.1,34.0,23.4,237.6,-13.4,65.2,13.0,17.4,21.7,52.2
+"7. Full Margin: 1 Slot @ 95% Margin (5m CD, 10h Session)",127,41.7,2.69,4607.2,37.9,26.4,273.5,-15.1,65.2,13.0,17.4,21.7,52.2
+"8. 24-Hour Dual Turbo: 2 Slots @ 45% Margin (5m CD, 24h)",823,67.3,2.66,87306.8,10.5,36.0,94.6,-4.1,95.7,26.1,60.9,73.9,91.3
+"9. 24-Hour Sniper Turbo: 1 Slot @ 80% Margin (5m CD, 24h)",291,40.2,1.67,54127.0,33.4,45.0,311.6,-13.5,73.9,26.1,47.8,52.2,60.9

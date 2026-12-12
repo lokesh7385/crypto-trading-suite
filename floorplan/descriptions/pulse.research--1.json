@@ -1,0 +1,164 @@
+{
+  "files": {
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/analyze_daily_growth.py": {
+      "name": "Daily Growth Analyzer",
+      "description": "Evaluates day-by-day profit and intraday drawdown across benchmark backtest windows."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/analyze_htf_signals.py": {
+      "name": "HTF Signal Diagnostics",
+      "description": "Inspects what indicator conditions produce high accuracy on 15-minute and 1-hour charts."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/analyze_ist_window.py": {
+      "name": "IST Trading Window Stats",
+      "description": "Breaks down strategy performance filtered to specific India Standard Time trading hours."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/analyze_results.py": {
+      "name": "Backtest CSV Summarizer",
+      "description": "Reads saved backtest result files and prints quick summary comparisons."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/compare_cooldown.py": {
+      "name": "Cooldown Comparison Test",
+      "description": "Compares baseline trading against zero-cooldown and 15-minute cooldown configurations."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/compare_majors_vs_alts.py": {
+      "name": "Majors vs Altcoins Test",
+      "description": "Compares higher-timeframe sniper performance between major coins and mid-cap altcoins."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/compare_market_vs_limit.py": {
+      "name": "Market vs Limit Order Test",
+      "description": "Compares market-order entries against passive limit-pullback entries across directions."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/curve_fitting_stress_test.py": {
+      "name": "Curve-Fitting Stress Test",
+      "description": "Checks whether tuned strategy parameters hold up under parameter shifts and stress friction."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/diagnose_trades.py": {
+      "name": "Trade Diagnostics Helper",
+      "description": "Inspects individual trade outcomes from scalp experiments to spot failure patterns."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/find_50pct_daily_roi.py": {
+      "name": "High Daily ROI Search",
+      "description": "Searches hybrid strategy settings for configurations targeting high daily return distributions."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/find_70pct_winrate.py": {
+      "name": "70% Win-Rate Grid Search",
+      "description": "Tests parameter grids and filters to find combinations exceeding seventy percent win rate."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/find_lowest_dd_strategy.py": {
+      "name": "Lowest Drawdown Finder",
+      "description": "Ranks strategies by consistent daily profit, lowest daily drawdown, and lowest max drawdown."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/optimize_1_to_1_5.py": {
+      "name": "1:1.5 Target Optimizer",
+      "description": "Tests filter combinations for fixed 1-to-1.5 risk-to-reward scalping setups."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/optimize_bigbeluga_ideas.py": {
+      "name": "BigBeluga Strategy Sweeps",
+      "description": "Tests custom filter variations on the Two-Pole Oscillator and VIDYA indicator strategy."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/print_daily_breakdown.py": {
+      "name": "Daily Breakdown Printer",
+      "description": "Prints per-day trade and return tables for the hybrid Supertrend EMA KAMA strategy."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/research_early_gainer_ignition.py": {
+      "name": "Early Ignition Study",
+      "description": "Analyzes volume spikes across eighty liquid Bybit perpetuals prior to daily pump rankings."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/research_htf_sniper.py": {
+      "name": "HTF Sniper Research",
+      "description": "Explores 15-minute and 1-hour sniper architectures across a 113-day dataset."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/run_official_winrate_study.py": {
+      "name": "Official Win-Rate Study",
+      "description": "Runs systematic win-rate optimization sweeps using the official 1-minute scalping engine."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_1m_optimizations.py": {
+      "name": "1m Strategy Optimization",
+      "description": "Tests parameter variations for 1-minute scalping entries and exits."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_3month_random_durations.py": {
+      "name": "90-Day Rolling Window Test",
+      "description": "Evaluates continuous rolling windows over ninety days comparing 1% and 3% take-profit targets."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_5m_1m_optimizations.py": {
+      "name": "5m/1m Combo Runner",
+      "description": "Triggers optimization sweeps across combined 5-minute and 1-minute setups."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_90d_top_gainer_single_trade.py": {
+      "name": "90-Day Single-Slot Study",
+      "description": "Tests trading one top-gainer position at a time across ninety days."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_accurate_daily_roi_90d.py": {
+      "name": "90-Day Daily ROI Check",
+      "description": "Measures realistic day-by-day returns over ninety days of multi-regime market history."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_accurate_daily_roi.py": {
+      "name": "Daily ROI Verification",
+      "description": "Runs the 1-minute scalping simulation directly to verify daily return consistency."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_advanced_winrate_filters.py": {
+      "name": "Advanced Win-Rate Filters",
+      "description": "Tests additional trend and volatility filters to raise trade win rate."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_all_positive_gainers_backtest.py": {
+      "name": "Positive Gainer Filter Test",
+      "description": "Compares scanner filters across all positive daily gainers rather than only the top three."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_bigbeluga_two_pole_vidya.py": {
+      "name": "BigBeluga Two-Pole Backtest",
+      "description": "Backtests the Two-Pole Oscillator and Volumatic VIDYA strategy across 1m, 5m, and 15m bars."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_constant_tp_sl.py": {
+      "name": "Static TP/SL Benchmark",
+      "description": "Benchmarks constant take-profit and stop-loss brackets without trailing stops."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_dual_triple_st_corrected.py": {
+      "name": "Dual/Triple ST Cross-Check",
+      "description": "Verifies dual and triple Supertrend portfolio backtests with corrected Wilder ATR bands."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_dual_triple_supertrend_top3.py": {
+      "name": "Top-3 Dual/Triple ST Suite",
+      "description": "Tests dual and triple Supertrend rules on top-3 daily gainers across 5m and 15m charts."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_early_ignition_scanner.py": {
+      "name": "Ignition Scanner Backtest",
+      "description": "Backtests early volume-ignition breakout entries across eighty liquid perpetual pairs."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_extreme_volume_ignition.py": {
+      "name": "Extreme Volume Study",
+      "description": "Tests 5x to 10x relative volume breakout setups on 5-minute and 15-minute candles."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_fixed_tp_percentages.py": {
+      "name": "Fixed TP Percentage Sweep",
+      "description": "Benchmarks fixed take-profit percentages across multi-day top-gainer datasets."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_full_1pct_tp_sizing.py": {
+      "name": "1% TP Sizing Comparison",
+      "description": "Compares 1-slot and 5-slot margin sizing with a full 1% take-profit target."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_high_winrate_ema.py": {
+      "name": "High Win-Rate EMA Study",
+      "description": "Evaluates EMA pullback setups aimed at achieving over seventy percent win rate."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_htf_accurate_sniper.py": {
+      "name": "HTF Accurate Sniper Test",
+      "description": "Simulates multi-timeframe sniper entries paired with a trailing runner target."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_htf_asymmetric_sniper.py": {
+      "name": "Asymmetric Sniper Runner",
+      "description": "Tests asymmetric two-stage take-profit scaling on higher-timeframe sniper signals."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_htf_sniper_deep.py": {
+      "name": "Deep HTF Sniper Sweep",
+      "description": "Compares maker limit entries versus breakout entries across a 113-day dataset."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_htf_sniper_high_wr.py": {
+      "name": "High-WR Sniper Tuning",
+      "description": "Tunes filters on the asymmetric sniper strategy to push win rate higher."
+    },
+    "01_bots_and_engines/01_supertrend_pulse_suite/scratch/test_htf_sniper_mtf_pairs.py": {
+      "name": "HTF Sniper Timeframe Pairs",
+      "description": "Tests different higher and lower timeframe combinations for sniper signal alignment."
+    }
+  }
+}

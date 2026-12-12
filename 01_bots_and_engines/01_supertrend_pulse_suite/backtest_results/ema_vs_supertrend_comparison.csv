@@ -1,0 +1,11 @@
+Strategy Architecture,Timeframe,Trade Win Rate,Daily Green Days %,Worst Single Day,Avg Daily DD,Overall Max DD,Profit Factor,Total ROI,Drawdown Risk Category
+"Dual Supertrend 1m (LONG, 0.5% TP, 5x10%)",1m execution / 5m HTF,72.3% - 73.1%,76.9% - 95.7%,-0.55% (Sep) / -1.90% (90d),0.67% - 1.07%,2.40% (Sep) / 3.40% (90d),2.37 - 2.52,+93.2% (23d) / +179.1% (90d),Ultra-Low (< 3.5%)
+"Dual Supertrend 1m (LONG, 0.75% TP, 5x10%)",1m execution / 5m HTF,64.2% - 65.0%,69.2% - 95.7%,-2.29% (Sep) / -2.70% (90d),0.93% - 1.24%,2.90% (Sep) / 5.07% (90d),2.55 - 2.57,+159.1% (23d) / +296.3% (90d),Very Low (< 5.1%)
+"Dual Supertrend 1m (BOTH, 1.0% TP, 5x10%)",1m execution / 5m HTF,55.3% - 55.9%,75.3% - 91.3%,-9.44% (Sep) / -3.01% (90d),1.30% - 2.69%,5.68% (90d) / 18.2% (Sep),1.94 - 2.23,+233.8% (23d) / +823.1% (90d),Moderate (5.7% - 18.2%)
+Strategy 4: Supertrend Dip Bounce,5m execution,76.9% - 77.8%,66.7% - 76.7%,-11.4% (90d) / -27.4% (Jul),4.62% - 6.51%,26.0% (90d) / 27.4% (Jul),1.30 - 1.73,"+94.6% (15d) / +13,695% (90d)",High (26.0% - 27.4%)
+Strategy 1: EMA 50 Invalidation (15m),15m execution,37.1% - 42.5%,65.6% - 74.2%,-15.8% (Aug) / -28.4% (90d),3.93% - 4.31%,18.0% (Aug) / 29.2% (90d),3.29 - 4.50,"+15,512% (Aug) / +44,705% (90d)",High (18.0% - 29.2%)
+Strategy 1: EMA 50 Invalidation + ATR Chop Filter,5m execution,28.6% - 32.8%,25.0% - 77.8%,-13.9% (Aug) / -17.2% (Sep),11.1% - 11.7%,33.5% (Aug) / 35.6% (Sep),0.92 - 1.74,"-14.2% (Aug) / +2,569% (Sep)",Very High (33.5% - 35.6%)
+Strategy 1: EMA 50 Invalidation (5m Benchmark),5m execution,25.5% - 28.5%,51.7% - 61.5%,-21.5% (Mar) / -26.6% (90d),3.55% - 5.46%,39.9% (180d) / 52.0% (90d),1.87 - 2.11,"+53,957% (180d) / +47,553% (90d)",Severe (39.9% - 52.0%)
+Strategy 3: Fixed 1:5 Risk-Reward,5m execution,25.5% - 31.5%,60.7% - 78.6%,-15.1% (Aug) / -40.9% (90d),7.65% - 8.08%,24.5% (Aug) / 56.7% (90d),1.16 - 1.98,"+263.8% (Aug) / +4,210% (90d)",Severe (24.5% - 56.7%)
+Strategy 2: EMA 4 / EMA 13 Cross Exit,5m execution,24.4% - 35.8%,47.8% - 78.6%,-7.37% (Aug) / -43.5% (90d),6.33% - 11.2%,23.1% (Aug) / 67.5% (90d),1.44 - 3.82,"+1,387% (Aug) / +3,253% (90d)",Extreme (23.1% - 67.5%)
+Strategy 1: EMA 50 Invalidation (1m),1m execution,20.0% - 23.5%,50.0% - 63.3%,-14.0% (Aug) / -27.0% (Sep),9.60% - 16.7%,28.6% (Aug) / 70.0% (Sep),1.04 - 1.41,"+1,232% (Aug) / +50.4% (Sep)",Extreme (28.6% - 70.0%)

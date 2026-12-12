@@ -1,0 +1,8 @@
+Architecture,Trades,Win Rate (%),Profit Factor,Total ROI (%),Max DD (%),Avg Win Move (%),Avg Loss Move (%),Max Move Caught (%),Moves >= 3%,Moves >= 5%
+1. HTF Sniper: Fixed TP +3.0% (Risk-Managed),783,31.8,0.75,-83.3,89.3,3.0,-1.45,3.0,170,0
+2. HTF Sniper: Fixed TP +5.0% (Big Wave Target),517,24.8,0.93,-34.4,69.1,5.0,-1.48,5.0,128,103
+3. HTF Sniper: Fixed TP +7.0% (Major Runner Target),457,17.9,0.77,-68.5,81.5,7.0,-1.48,7.0,82,82
+4. HTF Sniper: Dynamic R:R 1:2.0 (Adaptive Volatility),870,34.7,0.69,-87.2,92.7,2.67,-1.47,6.93,86,20
+5. HTF Sniper: Dynamic R:R 1:3.0 (Asymmetric Wave),663,26.5,0.74,-75.7,90.0,4.11,-1.47,10.4,125,42
+6. HTF Sniper: Split 50% @ +2.5% + 50% Trail Runner,833,33.0,0.31,-89.2,211.1,2.29,-1.36,12.31,63,18
+7. HTF Sniper: Pure Trend Ride (Exit on 15m ST Flip),2852,17.9,0.32,-100.0,100.0,1.12,-0.42,12.31,35,13

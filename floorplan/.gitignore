@@ -1,0 +1,10 @@
+# Keep Floorplan source config, descriptions, and clean shareable index.html tracked
+# Ignore local machine runtime/cache artifacts
+.cache/
+serve.pid
+graph.json
+query.mjs
+serve.mjs
+page-safety.mjs
+artifact.html
+crypto-trading-suite-map.html
